@@ -4,13 +4,17 @@
 
 خمس مهارات مجانية ومفتوحة المصدر تُضاف إلى Claude، مكتوبة بالعربية لأصحاب الأعمال وصنّاع المحتوى. تبدأ كل مهارة بإعداد قصير تعطيها فيه معلومات عملك وهدفك وأسلوبك، ثم تعمل على أساسها. وإن ثبّتّ أكثر من واحدة، فكلها تقرأ ملف عملك نفسه.
 
-| المهارة | ماذا تفعل | التحميل | جملة البداية |
+اضغط «نزّل ZIP» بجانب المهارة التي تريدها، ثم اتبع خطوات التثبيت تحت الجدول.
+
+| المهارة | التحميل | ماذا تفعل | جملة البداية |
 |---|---|---|---|
-| **التسويق الحديث** | تشخّص أين يتعطل التسويق، وتكتب العرض والرسالة، وتحسب ربح الإعلان، وتبني خطة 90 يومًا | [ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/modern-marketing-ar.zip) | جهّز مهارة التسويق على عملي |
-| **صناعة المحتوى** | تتعلّم أسلوبك من نصوصك، ثم تكتب المنشورات والكاروسيل وسكربتات الريلز والمقالات | [ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/content-maker-ar.zip) | جهّز مهارة المحتوى وتعلّم أسلوبي |
-| **المبيعات** | تحلّل محادثة العميل وتكتب الرد، وتعالج الاعتراضات، وترتّب المتابعة وعروض الأسعار | [ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/sales-ar.zip) | جهّز مهارة المبيعات |
-| **الأنظمة والمشاريع** | تحوّل شرحك إلى إجراء عمل مكتوب، وتوزّع الأدوار، وتخطط المشاريع، وتحدد ما يستحق الأتمتة | [ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/systems-projects-ar.zip) | جهّز مهارة الأنظمة |
-| **الخطة التسويقية** | تكتب الخطة السنوية في ملف Word، وتبني الموازنة في Excel بمعادلات حية، وتراجع الميزانية قبل اعتمادها | [ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/marketing-plan-ar.zip) | جهّز مهارة الخطة التسويقية على عملي |
+| **التسويق الحديث** | [نزّل ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/modern-marketing-ar.zip) | تشخّص أين يتعطل التسويق، وتكتب العرض والرسالة، وتحسب ربح الإعلان، وتبني خطة 90 يومًا | جهّز مهارة التسويق على عملي |
+| **صناعة المحتوى** | [نزّل ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/content-maker-ar.zip) | تتعلّم أسلوبك من نصوصك، ثم تكتب المنشورات والكاروسيل وسكربتات الريلز والمقالات | جهّز مهارة المحتوى وتعلّم أسلوبي |
+| **المبيعات** | [نزّل ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/sales-ar.zip) | تحلّل محادثة العميل وتكتب الرد، وتعالج الاعتراضات، وترتّب المتابعة وعروض الأسعار | جهّز مهارة المبيعات |
+| **الأنظمة والمشاريع** | [نزّل ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/systems-projects-ar.zip) | تحوّل شرحك إلى إجراء عمل مكتوب، وتوزّع الأدوار، وتخطط المشاريع، وتحدد ما يستحق الأتمتة | جهّز مهارة الأنظمة |
+| **الخطة التسويقية** | [نزّل ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/marketing-plan-ar.zip) | تكتب الخطة السنوية في ملف Word، وتبني الموازنة في Excel بمعادلات حية، وتراجع الميزانية قبل اعتمادها | جهّز مهارة الخطة التسويقية على عملي |
+
+⭐ إن أفادتك المهارات، فاضغط **Star** أعلى الصفحة حتى يصل إليها غيرك.
 
 ## التثبيت
 
