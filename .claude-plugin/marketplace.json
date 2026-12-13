@@ -1,0 +1,18 @@
+{
+  "name": "monemhejazi",
+  "owner": {
+    "name": "Abdelmoneim Hejazi",
+    "url": "https://www.monemhejazi.com"
+  },
+  "metadata": {
+    "description": "Free Arabic skills for Claude"
+  },
+  "plugins": [
+    {
+      "name": "arabic-business-skills",
+      "source": "./",
+      "description": "Five free Arabic business skills: marketing, marketing plans and budgets, content, sales, systems and projects.",
+      "category": "business"
+    }
+  ]
+}

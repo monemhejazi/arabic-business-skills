@@ -1,0 +1,19 @@
+{
+  "name": "arabic-business-skills",
+  "version": "1.1.0",
+  "description": "Five free Arabic business skills: marketing, marketing plans and budgets, content, sales, systems and projects.",
+  "author": {
+    "name": "Abdelmoneim Hejazi",
+    "url": "https://www.monemhejazi.com"
+  },
+  "homepage": "https://github.com/monemhejazi/arabic-business-skills",
+  "repository": "https://github.com/monemhejazi/arabic-business-skills",
+  "license": "MIT",
+  "keywords": [
+    "arabic",
+    "marketing",
+    "sales",
+    "content",
+    "operations"
+  ]
+}
