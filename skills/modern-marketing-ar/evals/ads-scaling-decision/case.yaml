@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ads-scaling-decision
+expected_outcome: |
+  يحسب ربح الطلب 11 قبل الإعلان و3.5 بعده، وعائد التعادل 2.27، وينصح بزيادة تدريجية بدل المضاعفة.

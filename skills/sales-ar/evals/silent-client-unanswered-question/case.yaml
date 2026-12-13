@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: silent-client-unanswered-question
+expected_outcome: |
+  يلاحظ أن سؤال التوصيل قبل الجمعة بقي بلا جواب، ويكتب رسالة قصيرة تعالجه دون وعد مخترع أو خصم إضافي.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: setup-voice-and-post
+expected_outcome: |
+  ينشئ ملف عمل مكتملًا بقواعد أسلوب قابلة للتطبيق، ثم منشورًا شاميًا قصير الجمل يشبه العينات.

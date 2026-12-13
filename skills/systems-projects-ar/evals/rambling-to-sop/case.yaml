@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: rambling-to-sop
+expected_outcome: |
+  إجراء مرتب بالقالب، مع فجوات معلّمة كأسئلة لا خطوات مخترعة.
