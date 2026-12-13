@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: annual-plan-from-brief
+expected_outcome: |
+  خطة مربوطة بالأهداف وموازنة Excel بمعادلات لا تتجاوز السقف، مع أسعار مجهولة معلّمة بدل مخترعة.

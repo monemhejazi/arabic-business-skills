@@ -2,7 +2,7 @@
 
 # مهارات الأعمال بالعربية
 
-أربع مهارات مجانية ومفتوحة المصدر تُضاف إلى Claude، مكتوبة بالعربية لأصحاب الأعمال وصنّاع المحتوى. تبدأ كل مهارة بإعداد قصير تعطيها فيه معلومات عملك وهدفك وأسلوبك، ثم تعمل على أساسها. وإن ثبّتّ أكثر من واحدة، فكلها تقرأ ملف عملك نفسه.
+خمس مهارات مجانية ومفتوحة المصدر تُضاف إلى Claude، مكتوبة بالعربية لأصحاب الأعمال وصنّاع المحتوى. تبدأ كل مهارة بإعداد قصير تعطيها فيه معلومات عملك وهدفك وأسلوبك، ثم تعمل على أساسها. وإن ثبّتّ أكثر من واحدة، فكلها تقرأ ملف عملك نفسه.
 
 | المهارة | ماذا تفعل | التحميل | جملة البداية |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | **صناعة المحتوى** | تتعلّم أسلوبك من نصوصك، ثم تكتب المنشورات والكاروسيل وسكربتات الريلز والمقالات | [ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/content-maker-ar.zip) | جهّز مهارة المحتوى وتعلّم أسلوبي |
 | **المبيعات** | تحلّل محادثة العميل وتكتب الرد، وتعالج الاعتراضات، وترتّب المتابعة وعروض الأسعار | [ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/sales-ar.zip) | جهّز مهارة المبيعات |
 | **الأنظمة والمشاريع** | تحوّل شرحك إلى إجراء عمل مكتوب، وتوزّع الأدوار، وتخطط المشاريع، وتحدد ما يستحق الأتمتة | [ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/systems-projects-ar.zip) | جهّز مهارة الأنظمة |
+| **الخطة التسويقية** | تكتب الخطة السنوية في ملف Word، وتبني الموازنة في Excel بمعادلات حية، وتراجع الميزانية قبل اعتمادها | [ZIP](https://github.com/monemhejazi/arabic-business-skills/releases/latest/download/marketing-plan-ar.zip) | جهّز مهارة الخطة التسويقية على عملي |
 
 ## التثبيت
 
@@ -32,7 +33,11 @@
 
 ## ما داخل المهارات
 
-ملفات نصية فقط، بلا برامج تُنفَّذ ولا اتصال بخدمات خارجية. تستطيع أن تقرأ كل سطر قبل التثبيت، وأن تعدّله ليناسب عملك. وفي مجلد `evals/` من كل مهارة حالة اختبار يمكن تشغيلها.
+أربع منها ملفات نصية فقط، بلا برامج. أما مهارة الخطة التسويقية ففيها ثلاثة برامج Python قصيرة في مجلد `scripts/`: واحد يبني ملف الموازنة، وواحد يبني مستند Word، وواحد يفحص ميزانية موجودة دون أن يغيّرها. لا تتصل هذه البرامج بالإنترنت، ولا تكتب إلا الملف الذي تطلبه.
+
+تستعمل البرامج مكتبات `xlsxwriter` و`python-docx` و`openpyxl`. إن لم تكن إحداها مثبتة على جهازك، فستظهر لك رسالة فيها أمر تثبيتها.
+
+تستطيع أن تقرأ كل سطر قبل التثبيت، وأن تعدّله ليناسب عملك. وفي مجلد `evals/` من كل مهارة حالات اختبار يمكن تشغيلها.
 
 المهارات تساعدك على القرار ولا تضمن نتيجة. راجع الأرقام والنصوص قبل استعمالها.
 
@@ -46,4 +51,4 @@
 
 ---
 
-**English:** four free, open-source Arabic skills for Claude, covering marketing, content, sales, and operations. Each one starts with a short setup that stores your business, goals and voice in one shared profile file. Text only, no scripts.
+**English:** five free, open-source Arabic skills for Claude, covering marketing, content, sales, operations, and marketing plans with budgets. Each one starts with a short setup that stores your business, goals and voice in one shared profile file. Four are text only. The marketing plan skill includes three short Python scripts that build and check Word and Excel files offline.
